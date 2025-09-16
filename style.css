@@ -1,13 +1,13 @@
 body {
   font-family: Arial, sans-serif;
-  background-color: #f2f2f2;
+  background-color:rgba(59, 5, 83, 0.349);
   padding: 20px;
 }
 
 .container {
   max-width: 500px;
   margin: auto;
-  background-color: white;
+  background-color: rgba(0, 127, 247, 0.39);
   padding: 20px;
   border-radius: 10px;
 }
